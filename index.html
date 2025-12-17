@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task X</title>
+</head>
+<body>
+
+<h2>Task X – Task Name</h2>
+
+<!-- Inputs -->
+
+<button onclick="run()">Run</button>
+<p id="result"></p>
+
+<script>
+function run() {
+  let s = "Hello World JS";
+  let words = s.split(" ").length;
+  let spaces = (s.match(/ /g)||[]).length;
+  document.getElementById("result").innerText =
+    "Words: " + words + ", Spaces: " + spaces;
+}
+</script>
+
+
+</body>
+</html>
